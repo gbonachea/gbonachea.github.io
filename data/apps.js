@@ -127,7 +127,7 @@ const stellarApps = [
     "pinned": true,
     "showInLauncher": false,
     "siteUrl": "https://art-ripoll.github.io/",
-    "iconImage": "picture/web/Stellar.png"
+    "iconImage": "picture/web/ART.png"
   },
   {
     "id": "B&R",
@@ -135,8 +135,8 @@ const stellarApps = [
     "description": "",
     "pinned": true,
     "showInLauncher": false,
-    "siteUrl": "#",
-    "iconImage": "picture/web/Stellar.png"
+    "siteUrl": "https://br-cybec.github.io/",
+    "iconImage": "picture/web/Browser.png"
   },
   {
     "id": "StellarOS",
@@ -145,7 +145,7 @@ const stellarApps = [
     "pinned": true,
     "showInLauncher": false,
     "siteUrl": "#",
-    "iconImage": "picture/web/Stellar.png"
+    "iconImage": "picture/web/stellar.png"
   },
   {
     "id": "fennex",
