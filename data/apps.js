@@ -357,8 +357,8 @@ const stellarApps = [
     "longDescription": "Navegador Web.",
     "sourceUrl": "",
     "downloads": [
-      {"format": "DEB", "url": ""},
-      {"format": "RPM", "url": ""},
+      {"format": "DEB ALL", "url": "https://github.com/gbonachea/Stellar-Busqueda/releases/download/Stellar-Busqueda-2.7/stellar-busqueda_2.7_all.deb"},
+      {"format": "DEB AMD", "url": "https://github.com/gbonachea/Stellar-Busqueda/releases/download/Stellar-Busqueda-2.7/stellarbusqueda_2.7_amd64.deb"},
       {"format": "AppImage", "url": ""}
     ],
     "screenshot": "picture/stellarbusqueda/SB.png",
