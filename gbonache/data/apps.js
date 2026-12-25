@@ -97,7 +97,7 @@ const stellarApps = [
       {"format": "RPM", "url": ""},
       {"format": "AppImage", "url": ""}
     ],
-    "screenshot": "gbonache/picture/stellargravity/stellardesktop.png",
+    "screenshot": "gbonache/picture/stellardesktop/stellardesktop.png",
     "iconImage": "gbonache/picture/gravity/gravity.png"
   },
   {
@@ -550,7 +550,7 @@ const stellarApps = [
       {"format": "AppImage", "url": ""}
     ],
     "screenshot": "",
-    "iconImage": "gbonache/picture/stellarwim/gravityclassic.png"
+    "iconImage": "gbonache/picture/gravityclassic/gravityclassic.png"
   },
   {
     "id": "stellarlx",
@@ -566,7 +566,7 @@ const stellarApps = [
       {"format": "AppImage", "url": ""}
     ],
     "screenshot": "",
-    "iconImage": "gbonache/picture/stellarwim/stellarlx.png"
+    "iconImage": "gbonache/picture/stellarlx/stellarlx.png"
   },
   {
     "id": "stellardroidesk",
@@ -582,6 +582,6 @@ const stellarApps = [
       {"format": "AppImage", "url": ""}
     ],
     "screenshot": "",
-    "iconImage": "gbonache/picture/stellarwim/stellardroidesk.png"
+    "iconImage": "gbonache/picture/stellardroidesk/stellardroidesk.png"
   },
 ];
