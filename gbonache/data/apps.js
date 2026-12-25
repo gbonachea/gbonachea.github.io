@@ -81,7 +81,7 @@ const stellarApps = [
       {"format": "DEB-LABWC", "url": "https://github.com/gbonachea/Stellar-Gravity/releases/download/Stellar-Gravity/stellar-gravity-labwc_0.1.0_amd64.deb"},
       {"format": "AppImage", "url": ""}
     ],
-    "screenshot": "",
+    "screenshot": "gbonache/picture/stellargravity/stellargravity.png",
     "iconImage": "gbonache/picture/stellargravity/SF.png"
   },
   {
@@ -97,7 +97,7 @@ const stellarApps = [
       {"format": "RPM", "url": ""},
       {"format": "AppImage", "url": ""}
     ],
-    "screenshot": "",
+    "screenshot": "gbonache/picture/stellargravity/stellardesktop.png",
     "iconImage": "gbonache/picture/gravity/gravity.png"
   },
   {
@@ -535,5 +535,53 @@ const stellarApps = [
     ],
     "screenshot": "",
     "iconImage": "gbonache/picture/stellarwim/stellar-wim.png"
+  },
+  {
+    "id": "gravityclassic",
+    "name": "Gravity Classic",
+    "description": "Proyecto del ecosistema Stellar",
+    "category": "Proyectos",
+    "pinned": false,
+    "longDescription": "Windows Manager/Compositor.",
+    "sourceUrl": "https://github.com/gbonachea/Gravity-Classic",
+    "downloads": [
+      {"format": "DEB", "url": ""},
+      {"format": "RPM", "url": ""},
+      {"format": "AppImage", "url": ""}
+    ],
+    "screenshot": "",
+    "iconImage": "gbonache/picture/stellarwim/gravityclassic.png"
+  },
+  {
+    "id": "stellarlx",
+    "name": "Stellar LX",
+    "description": "Proyecto del ecosistema Stellar",
+    "category": "Proyectos",
+    "pinned": false,
+    "longDescription": "Windows Manager/Compositor.",
+    "sourceUrl": "https://github.com/gbonachea/Stellar-LX",
+    "downloads": [
+      {"format": "DEB", "url": ""},
+      {"format": "RPM", "url": ""},
+      {"format": "AppImage", "url": ""}
+    ],
+    "screenshot": "",
+    "iconImage": "gbonache/picture/stellarwim/stellarlx.png"
+  },
+  {
+    "id": "stellardroidesk",
+    "name": "Stellar DroiDesk",
+    "description": "Proyecto del ecosistema Stellar",
+    "category": "Proyectos",
+    "pinned": false,
+    "longDescription": "Windows Manager/Compositor.",
+    "sourceUrl": "https://github.com/gbonachea/Stellar-DroiDesk",
+    "downloads": [
+      {"format": "DEB", "url": ""},
+      {"format": "RPM", "url": ""},
+      {"format": "AppImage", "url": ""}
+    ],
+    "screenshot": "",
+    "iconImage": "gbonache/picture/stellarwim/stellardroidesk.png"
   },
 ];
