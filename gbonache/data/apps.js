@@ -91,9 +91,9 @@ const stellarApps = [
     "category": "Browser",
     "pinned": true,
     "longDescription": "Desktop.",
-    "sourceUrl": "",
+    "sourceUrl": "https://github.com/gbonachea/Stellar-Desktop",
     "downloads": [
-      {"format": "DEB", "url": ""},
+      {"format": "DEB", "url": "https://github.com/gbonachea/Stellar-Desktop/releases/download/Stellar-Desktop/stellar-desktop_1.0.0-1_amd64.deb"},
       {"format": "RPM", "url": ""},
       {"format": "AppImage", "url": ""}
     ],
@@ -335,10 +335,10 @@ const stellarApps = [
     "category": "Proyectos",
     "pinned": false,
     "longDescription": "Navegador Web.",
-    "sourceUrl": "",
+    "sourceUrl": "https://github.com/gbonachea/Stellar-Busqueda",
     "downloads": [
-      {"format": "DEB", "url": ""},
-      {"format": "RPM", "url": ""},
+      {"format": "DEB ALL", "url": "https://github.com/gbonachea/Stellar-Busqueda/releases/download/Stellar-Busqueda-2.7/stellar-busqueda_2.7_all.deb"},
+      {"format": "DEB UB.26.04", "url": "https://github.com/gbonachea/Stellar-Busqueda/releases/download/Stellar-Busqueda-2.7/stellarbusqueda_2.7_amd64.deb"},
       {"format": "AppImage", "url": ""}
     ],
     "screenshot": "gbonache/picture/stellarbusqueda/SB.png",
@@ -367,10 +367,10 @@ const stellarApps = [
     "category": "Proyectos",
     "pinned": false,
     "longDescription": "Navegador Web.",
-    "sourceUrl": "",
+    "sourceUrl": "https://github.com/gbonachea/Stellar-Explorer",
     "downloads": [
       {"format": "DEB", "url": ""},
-      {"format": "RPM", "url": ""},
+      {"format": "DEB UB.26.04", "url": "https://github.com/gbonachea/Stellar-Explorer/releases/download/Stellar-Explorer-2.0/stellarexplorer_2.0_amd64.deb"},
       {"format": "AppImage", "url": ""}
     ],
     "screenshot": "gbonache/picture/stellarexplorer/SE.png",
