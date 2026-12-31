@@ -75,7 +75,7 @@ const stellarApps = [
     "category": "Browser",
     "pinned": true,
     "longDescription": "Desktop.",
-    "sourceUrl": "",
+    "sourceUrl": "https://github.com/gbonachea/Stellar-Gravity",
     "downloads": [
       {"format": "DEB-StellarWiM", "url": "https://github.com/gbonachea/Stellar-Gravity/releases/download/Stellar-Gravity/stellar-gravity_0.1.0_amd64.deb"},
       {"format": "DEB-LABWC", "url": "https://github.com/gbonachea/Stellar-Gravity/releases/download/Stellar-Gravity/stellar-gravity-labwc_0.1.0_amd64.deb"},
@@ -479,9 +479,9 @@ const stellarApps = [
     "category": "Proyectos",
     "pinned": false,
     "longDescription": "Navegador Web.",
-    "sourceUrl": "",
+    "sourceUrl": "https://github.com/gbonachea/Stellar-Player",
     "downloads": [
-      {"format": "DEB", "url": ""},
+      {"format": "DEB", "url": "https://github.com/gbonachea/Stellar-Player/releases/download/Stellar-Player/stellar-player_2.0_amd64.deb"},
       {"format": "RPM", "url": ""},
       {"format": "AppImage", "url": ""}
     ],
